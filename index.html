@@ -1,0 +1,71 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/EHZTXduFm2</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://cdn.discordapp.com/attachments/1413112462718402632/1423026474205708308/4ebdd5c7466e2842b12efae93d45075d.jpg?ex=68ded02e&is=68dd7eae&hm=dad6781cdd6f15416d6bad6d08d893d255521a432e0e3e33a28e34b33fac91eb&') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #3de709;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-container img {
+            width: 750px; 
+            height: auto;
+            border: 2px solid #3de709; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.7); 
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #3de709; 
+            text-shadow: 0px 0px 8px #3de709, 0px 0px 15px #3de709, 0px 0px 25px #3de709; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 3em; 
+            color: #f0f0f0; 
+            text-shadow: 0px 0px 8px #fffefe, 0px 0px 15px #ffffff, 0px 0px 25px #ffffff; 
+            letter-spacing: 4.5px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="https://media.discordapp.net/attachments/1329525150139551826/1374680874611638432/b87cfa85a87b3c0c.jpg?ex=68de4654&is=68dcf4d4&hm=2a4dfd17550f071c14278b3f341bd0a551597cdda6dd6b79f725eecd8a447100&=&format=webp&width=589&height=589" alt="Discord Image">
+    </div>
+    <audio autoplay loop>
+        <source src="aa.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+     <div class="text">سلام عليكم تسسلم عليكم ام عنزه
+    <div class="info" id="ip-info">
+        <strong>IP: <span id="ip"></span></strong><br>
+        <span><strong>:</strong> <span id=""></span></span><br>
+    </div>
+    <div class="text">https://discord.gg/0e</div>
+
+    <script>
+         fetch('https://ipinfo.io/json')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
